@@ -607,8 +607,3 @@ Technologies:
 
 ---
 
-# License
-
-This project is intended for learning, API automation practice, and interview preparation.
-
----
