@@ -1,0 +1,9 @@
+pojo_requests\PostRequest.class
+pojo_requests\RegisterRequest.class
+pojo_responses\CategoryResponse.class
+pojo_responses\PostResponse.class
+pojo_responses\Role.class
+pojo_responses\RegisterResponse.class
+pojo_requests\CategoryRequest.class
+pojo_requests\LoginRequest.class
+pojo_responses\LoginResponse.class

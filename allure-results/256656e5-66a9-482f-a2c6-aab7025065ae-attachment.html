@@ -1,0 +1,28 @@
+<div>POST to http://localhost:9092/api/user/58/category/379/posts</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;title&quot;: &quot;machine learning&quot;,
+    &quot;content&quot;: &quot;Rust is a general-purpose programming language emphasizing performance, type safety, and concurrency. It enforces memory safety, meaning that all references point to valid memory&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJuZXd0ZXN0QGdtYWlsLmNvbSIsImlhdCI6MTc4MDkyMDM5MCwiZXhwIjoxNzgwOTM4MzkwfQ.lP2NlrRMIWQQuQjKCEmuW7IPHK0qaSXno8knI_zWR39bof8BDVK75tpK6qFLjjztPHC2lEnk7c9NBlQBcEjWhw</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;http://localhost:9092/api/user/58/category/379/posts&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJuZXd0ZXN0QGdtYWlsLmNvbSIsImlhdCI6MTc4MDkyMDM5MCwiZXhwIjoxNzgwOTM4MzkwfQ.lP2NlrRMIWQQuQjKCEmuW7IPHK0qaSXno8knI_zWR39bof8BDVK75tpK6qFLjjztPHC2lEnk7c9NBlQBcEjWhw&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;title&quot;: &quot;machine learning&quot;,
+    &quot;content&quot;: &quot;Rust is a general-purpose programming language emphasizing performance, type safety, and concurrency. It enforces memory safety, meaning that all references point to valid memory&quot;
+}&#39;
+    </div>
+
